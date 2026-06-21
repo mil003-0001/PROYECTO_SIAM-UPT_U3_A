@@ -63,6 +63,76 @@ namespace PROYECTO_SIAM_UPT_U3.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap aSalir {
+            get {
+                object obj = ResourceManager.GetObject("aSalir", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Captura_de_pantalla_2026_06_21_002006 {
+            get {
+                object obj = ResourceManager.GetObject("Captura de pantalla 2026-06-21 002006", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Captura_de_pantalla_2026_06_21_003740 {
+            get {
+                object obj = ResourceManager.GetObject("Captura de pantalla 2026-06-21 003740", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Captura_de_pantalla_2026_06_21_004244 {
+            get {
+                object obj = ResourceManager.GetObject("Captura de pantalla 2026-06-21 004244", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Captura_de_pantalla_2026_06_21_004251 {
+            get {
+                object obj = ResourceManager.GetObject("Captura de pantalla 2026-06-21 004251", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Captura_de_pantalla_2026_06_21_004256 {
+            get {
+                object obj = ResourceManager.GetObject("Captura de pantalla 2026-06-21 004256", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap home {
+            get {
+                object obj = ResourceManager.GetObject("home", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap logo {
             get {
                 object obj = ResourceManager.GetObject("logo", resourceCulture);
@@ -106,6 +176,16 @@ namespace PROYECTO_SIAM_UPT_U3.Properties {
         internal static System.Drawing.Bitmap LOGOO_LOGIN {
             get {
                 object obj = ResourceManager.GetObject("LOGOO LOGIN", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap LOGOO_LOGIN1 {
+            get {
+                object obj = ResourceManager.GetObject("LOGOO LOGIN1", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

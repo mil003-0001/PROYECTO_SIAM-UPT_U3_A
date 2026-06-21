@@ -8,3 +8,4 @@ C:\Users\Mi Equipo\source\repos\PROGRA_II\PROYECTO_SIAM_UPT_U3\PROYECTO_SIAM_UPT
 C:\Users\Mi Equipo\source\repos\PROGRA_II\PROYECTO_SIAM_UPT_U3\PROYECTO_SIAM_UPT_U3\obj\Debug\PROYECTO_SIAM_UPT_U3.csproj.CoreCompileInputs.cache
 C:\Users\Mi Equipo\source\repos\PROGRA_II\PROYECTO_SIAM_UPT_U3\PROYECTO_SIAM_UPT_U3\obj\Debug\PROYECTO_SIAM_UPT_U3.exe
 C:\Users\Mi Equipo\source\repos\PROGRA_II\PROYECTO_SIAM_UPT_U3\PROYECTO_SIAM_UPT_U3\obj\Debug\PROYECTO_SIAM_UPT_U3.pdb
+C:\Users\Mi Equipo\source\repos\PROGRA_II\PROYECTO_SIAM_UPT_U3\PROYECTO_SIAM_UPT_U3\obj\Debug\PROYECTO_SIAM_UPT_U3.MDIPrincipal.resources

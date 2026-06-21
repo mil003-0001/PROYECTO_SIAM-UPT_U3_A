@@ -16,7 +16,7 @@ namespace PROYECTO_SIAM_UPT_U3
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new FrmLogin());
+            Application.Run(new MDIPrincipal());
         }
     }
 }

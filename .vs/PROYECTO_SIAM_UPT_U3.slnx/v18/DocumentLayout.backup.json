@@ -3,11 +3,23 @@
   "WorkspaceRootPath": "C:\\Users\\Mi Equipo\\source\\repos\\PROGRA_II\\PROYECTO_SIAM_UPT_U3\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{20EEA170-4C58-4EB4-BD9E-6211035F8EEC}|PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3.csproj|c:\\users\\mi equipo\\source\\repos\\progra_ii\\proyecto_siam_upt_u3\\proyecto_siam_upt_u3\\formularios\\mdiprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20EEA170-4C58-4EB4-BD9E-6211035F8EEC}|PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3.csproj|solutionrelative:proyecto_siam_upt_u3\\formularios\\mdiprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20EEA170-4C58-4EB4-BD9E-6211035F8EEC}|PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3.csproj|c:\\users\\mi equipo\\source\\repos\\progra_ii\\proyecto_siam_upt_u3\\proyecto_siam_upt_u3\\formularios\\frminicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20EEA170-4C58-4EB4-BD9E-6211035F8EEC}|PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3.csproj|solutionrelative:proyecto_siam_upt_u3\\formularios\\frminicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20EEA170-4C58-4EB4-BD9E-6211035F8EEC}|PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3.csproj|c:\\users\\mi equipo\\source\\repos\\progra_ii\\proyecto_siam_upt_u3\\proyecto_siam_upt_u3\\formularios\\mdiprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20EEA170-4C58-4EB4-BD9E-6211035F8EEC}|PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3.csproj|solutionrelative:proyecto_siam_upt_u3\\formularios\\mdiprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{20EEA170-4C58-4EB4-BD9E-6211035F8EEC}|PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3.csproj|c:\\users\\mi equipo\\source\\repos\\progra_ii\\proyecto_siam_upt_u3\\proyecto_siam_upt_u3\\formularios\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{20EEA170-4C58-4EB4-BD9E-6211035F8EEC}|PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3.csproj|solutionrelative:proyecto_siam_upt_u3\\formularios\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{20EEA170-4C58-4EB4-BD9E-6211035F8EEC}|PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3.csproj|c:\\users\\mi equipo\\source\\repos\\progra_ii\\proyecto_siam_upt_u3\\proyecto_siam_upt_u3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{20EEA170-4C58-4EB4-BD9E-6211035F8EEC}|PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3.csproj|C:\\Users\\Mi Equipo\\source\\repos\\PROGRA_II\\PROYECTO_SIAM_UPT_U3\\proyecto_siam_upt_u3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{20EEA170-4C58-4EB4-BD9E-6211035F8EEC}|PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3.csproj|solutionrelative:proyecto_siam_upt_u3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -18,29 +30,66 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MDIPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\Mi Equipo\\source\\repos\\PROGRA_II\\PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3\\Formularios\\MDIPrincipal.cs",
+              "RelativeDocumentMoniker": "PROYECTO_SIAM_UPT_U3\\Formularios\\MDIPrincipal.cs",
+              "ToolTip": "C:\\Users\\Mi Equipo\\source\\repos\\PROGRA_II\\PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3\\Formularios\\MDIPrincipal.cs*",
+              "RelativeToolTip": "PROYECTO_SIAM_UPT_U3\\Formularios\\MDIPrincipal.cs*",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwF8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T05:28:21.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "FrmInicio.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Mi Equipo\\source\\repos\\PROGRA_II\\PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3\\Formularios\\FrmInicio.cs",
+              "RelativeDocumentMoniker": "PROYECTO_SIAM_UPT_U3\\Formularios\\FrmInicio.cs",
+              "ToolTip": "C:\\Users\\Mi Equipo\\source\\repos\\PROGRA_II\\PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3\\Formularios\\FrmInicio.cs [Dise\u00F1o]",
+              "RelativeToolTip": "PROYECTO_SIAM_UPT_U3\\Formularios\\FrmInicio.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T05:27:30.711Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MDIPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Mi Equipo\\source\\repos\\PROGRA_II\\PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3\\Formularios\\MDIPrincipal.cs",
+              "RelativeDocumentMoniker": "PROYECTO_SIAM_UPT_U3\\Formularios\\MDIPrincipal.cs",
+              "ToolTip": "C:\\Users\\Mi Equipo\\source\\repos\\PROGRA_II\\PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3\\Formularios\\MDIPrincipal.cs [Dise\u00F1o]*",
+              "RelativeToolTip": "PROYECTO_SIAM_UPT_U3\\Formularios\\MDIPrincipal.cs [Dise\u00F1o]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T03:52:58.266Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Mi Equipo\\source\\repos\\PROGRA_II\\PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3\\Program.cs",
               "RelativeDocumentMoniker": "PROYECTO_SIAM_UPT_U3\\Program.cs",
               "ToolTip": "C:\\Users\\Mi Equipo\\source\\repos\\PROGRA_II\\PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3\\Program.cs",
               "RelativeToolTip": "PROYECTO_SIAM_UPT_U3\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-21T03:11:21.308Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "FrmLogin.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Mi Equipo\\source\\repos\\PROGRA_II\\PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3\\Formularios\\FrmLogin.cs",
               "RelativeDocumentMoniker": "PROYECTO_SIAM_UPT_U3\\Formularios\\FrmLogin.cs",
-              "ToolTip": "C:\\Users\\Mi Equipo\\source\\repos\\PROGRA_II\\PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3\\Formularios\\FrmLogin.cs [Dise\u00F1o]*",
-              "RelativeToolTip": "PROYECTO_SIAM_UPT_U3\\Formularios\\FrmLogin.cs [Dise\u00F1o]*",
+              "ToolTip": "C:\\Users\\Mi Equipo\\source\\repos\\PROGRA_II\\PROYECTO_SIAM_UPT_U3\\PROYECTO_SIAM_UPT_U3\\Formularios\\FrmLogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "PROYECTO_SIAM_UPT_U3\\Formularios\\FrmLogin.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-21T03:11:10.633Z",
               "EditorCaption": " [Dise\u00F1o]"
